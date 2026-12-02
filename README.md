@@ -77,6 +77,8 @@ Evals cover the happy-path booking, no booking without a yes, prices from the li
 
 ## Run it locally
 
+Quick demo: with only `ANTHROPIC_API_KEY` in `.env.local`, `npm run dev` serves the demo chat at http://localhost:3000/w/pico-auto-care in memory (no console, data resets on restart).
+
 1. `npm install`
 2. Create a free [Supabase](https://supabase.com) project. In the SQL editor, run `supabase/migrations/0001_init.sql`.
 3. `cp .env.example .env.local` and fill in Supabase and Anthropic keys (Twilio is optional).

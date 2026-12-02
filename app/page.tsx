@@ -13,6 +13,7 @@ export default function Home() {
         <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
           <Link className="btn pri" href="/app">Open the console</Link>
           <Link className="btn" href="/w/pico-auto-care">Try the demo chat</Link>
+          <Link className="btn" href="/showcase">Watch the demo</Link>
         </div>
       </div>
     </main>

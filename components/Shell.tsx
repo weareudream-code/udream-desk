@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
+import { Logo } from "@/components/Logo";
 
 const ICONS: Record<string, React.ReactNode> = {
   inbox: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M4 13h4l2 3h4l2-3h4" /><path d="M5.5 5h13L21 13v6H3v-6z" /></svg>,
@@ -14,7 +15,7 @@ export function Rail({ slug, needsYou, initials }: { slug: string; needsYou: num
   const path = usePathname();
   return (
     <nav className="rail" aria-label="Main">
-      <Link className="logo" href="/app" title="UDREAM Desk">U<b>D</b></Link>
+      <Link className="rail-logo" href="/app" title="UDREAM Desk"><Logo tone="white" height={14} /></Link>
       {Object.keys(ICONS).map((k) => (
         <Link key={k} className="nav" href={`/app/${slug}/${k}`} title={TITLES[k]} aria-current={path?.startsWith(`/app/${slug}/${k}`) ? "page" : undefined}>
           {ICONS[k]}

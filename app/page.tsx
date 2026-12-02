@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 
 export default function Home() {
   return (
     <main className="center">
       <div className="authcard" style={{ width: "min(560px,100%)" }}>
-        <span className="logo" style={{ margin: 0 }}>U<b>D</b></span>
+        <Logo height={32} />
         <h1>UDREAM Desk</h1>
         <p style={{ margin: 0, color: "var(--mute)" }}>
           An AI receptionist for local businesses. It answers web chat, texts and calls in English, Spanish, Mandarin and Cantonese,

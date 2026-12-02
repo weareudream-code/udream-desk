@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { Logo } from "@/components/Logo";
 
 type Msg = { who: "c" | "a" | "sys"; text: string };
 
@@ -61,7 +62,7 @@ export function ChatWidget({ slug, name, greeting }: { slug: string; name: strin
           <textarea rows={1} value={text} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }} placeholder="Ask about a price, opening or booking…" aria-label="Message" maxLength={2000} />
           <button className="send" disabled={busy || !text.trim()} aria-label="Send"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
         </div>
-        <p className="hint">Powered by UDREAM Desk</p>
+        <p className="hint powered">Powered by <Logo height={11} /> Desk</p>
       </form>
     </main>
   );

@@ -11,6 +11,11 @@ button,input,select,textarea{font:inherit;color:inherit}
 .rail{background:var(--rail);display:flex;flex-direction:column;align-items:center;padding:14px 0;gap:6px}
 .logo{white-space:nowrap;width:36px;height:36px;border-radius:9px;background:#fff;color:#0b0b0c;display:flex;justify-content:center;align-items:center;font-weight:800;font-size:14px;margin-bottom:14px;letter-spacing:-.04em;text-decoration:none}
 .logo b{color:var(--red)}
+.brand{display:inline-flex;align-items:center;line-height:0}.brand img{display:block;width:auto}
+.brand.auto .on-dark{display:none}
+@media(prefers-color-scheme:dark){.brand.auto .on-light{display:none}.brand.auto .on-dark{display:block}}
+.rail-logo{display:flex;justify-content:center;align-items:center;width:56px;height:36px;margin-bottom:14px}
+.powered{display:flex;align-items:center;justify-content:center;gap:5px}
 .nav{width:44px;height:44px;border-radius:10px;color:#a1a1aa;display:grid;place-items:center;position:relative;text-decoration:none}
 .nav:hover{background:#1c1c1f;color:#fff}.nav[aria-current=page]{background:#27272a;color:#fff}
 .nav svg{width:20px;height:20px}

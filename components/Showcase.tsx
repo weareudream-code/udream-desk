@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { SCENARIOS, SHOWCASE_BUSINESS, type ToolCall } from "@/lib/showcase";
+import { Logo } from "@/components/Logo";
 
 type Msg = { who: "c" | "a" | "sys"; text: string };
 type Logged = ToolCall & { id: number };
@@ -106,7 +107,7 @@ export function Showcase() {
   return (
     <div className="sc">
       <header className="sc-top">
-        <span className="logo" style={{ margin: 0 }}>U<b>D</b></span>
+        <Logo height={30} />
         <div>
           <h1>UDREAM Desk: see it work</h1>
           <p>Scripted demo of a real shop's assistant. Same chat, same booking rules, no live AI.</p>
@@ -145,7 +146,7 @@ export function Showcase() {
                 <textarea rows={1} value={draft} readOnly placeholder="Ask about a price, opening or booking…" aria-label="Message (demo)" />
                 <button className="send" disabled aria-label="Send"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
               </div>
-              <p className="hint">Powered by UDREAM Desk</p>
+              <p className="hint powered">Powered by <Logo height={11} /> Desk</p>
             </div>
           </div>
         </div>

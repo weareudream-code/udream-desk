@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { browserClient } from "@/lib/supabase/browser";
+import { Logo } from "@/components/Logo";
 
 export default function Login() {
   const [mode, setMode] = useState<"in" | "up">("in");
@@ -25,7 +26,7 @@ export default function Login() {
   return (
     <main className="center">
       <form className="authcard" onSubmit={submit}>
-        <a className="logo" href="/" style={{ margin: 0 }}>U<b>D</b></a>
+        <a href="/" aria-label="UDREAM Desk home"><Logo height={28} /></a>
         <h1>{mode === "in" ? "Sign in to UDREAM Desk" : "Create your account"}</h1>
         <label className="field"><span>Email</span><input className="input" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" /></label>
         <label className="field"><span>Password</span><input className="input" type="password" required minLength={8} value={password} onChange={(e) => setPassword(e.target.value)} autoComplete={mode === "in" ? "current-password" : "new-password"} /></label>

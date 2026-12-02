@@ -22,7 +22,7 @@ export function ChatWidget({ slug, name, greeting }: { slug: string; name: strin
       session.current = crypto.randomUUID();
     }
   }, [slug]);
-  useEffect(() => end.current?.scrollIntoView({ block: "end" }), [msgs, busy]);
+  useEffect(() => { end.current?.scrollIntoView({ block: "end" }); }, [msgs, busy]);
 
   async function send(e?: React.FormEvent) {
     e?.preventDefault();
@@ -53,7 +53,7 @@ export function ChatWidget({ slug, name, greeting }: { slug: string; name: strin
             <div key={i} className={`row ${m.who === "a" ? "cu" : "ai"}`}><div><div className="bub">{m.text}</div></div></div>
           ),
         )}
-        {busy && <div className="row cu"><div><div className="bub">Typing…</div></div></div>}
+        {busy && <div className="row cu"><div><div className="bub typing">Typing…</div></div></div>}
         <div ref={end} />
       </div>
       <form className="comp" onSubmit={send}>

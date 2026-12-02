@@ -1,7 +1,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f4f4f5,#09090b);--surf:light-dark(#ffffff,#131316);--surf2:light-dark(#fafafa,#18181b);--line:light-dark(#e4e4e7,#27272a);--ink:light-dark(#18181b,#f4f4f5);--mute:light-dark(#71717a,#a1a1aa);--soft:light-dark(#f4f4f5,#1f1f23);--red:#e5484d;--redbg:light-dark(#fff0f0,#2a1416);--grn:light-dark(#15803d,#4ade80);--grnbg:light-dark(#ecfdf3,#12241a);--amb:light-dark(#b45309,#fbbf24);--ambbg:light-dark(#fff7ed,#2a1f0e);--blu:light-dark(#2563eb,#60a5fa);--rail:#0b0b0c}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%}
-body{background:var(--bg);color:var(--ink);font:14px/1.5 var(--font-inter),Inter,system-ui,sans-serif}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif}
 a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--blu);outline-offset:2px}
@@ -71,6 +71,7 @@ textarea.input{resize:vertical;min-height:80px;line-height:1.45}
 .cu .bub{background:var(--surf);border:1px solid var(--line);border-top-left-radius:4px}
 .ai .bub{margin-left:auto;background:var(--ink);color:var(--surf);border-top-right-radius:4px}
 .ai.staff .bub{background:var(--blu);color:#fff}
+.bub.typing{white-space:nowrap}
 .who{font-size:12px;color:var(--mute);margin:0 0 3px}
 .ai .who{text-align:right}
 .mav{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:11px;font-weight:700;color:#fff;margin-top:18px;background:#71717a}

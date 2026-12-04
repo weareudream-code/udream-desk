@@ -69,7 +69,7 @@ Each of these is a way an LLM receptionist commonly goes wrong. Each fix is in c
 ## Tests and evals
 
 ```bash
-npm test        # 22 unit tests: tools, guardrails, agent loop with a scripted fake model
+npm test        # 32 unit tests: tools, guardrails, agent loop with a scripted fake model, demo mode and showcase
 npm run eval    # 11 behaviour scenarios against the real Claude API (needs ANTHROPIC_API_KEY)
 ```
 
@@ -100,3 +100,6 @@ Next.js 15 (App Router, server actions) · TypeScript · Supabase (Postgres, Aut
 - Google Calendar sync and SMS reminders the day before
 - Missed-call text-back and weekly report for each client
 - Per-business usage and billing
+
+## License
+MIT. See [LICENSE](LICENSE).

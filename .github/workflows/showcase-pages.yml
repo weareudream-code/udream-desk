@@ -1,0 +1,34 @@
+name: Showcase on GitHub Pages
+# Publishes the offline /showcase demo (no database, no API key) to
+# https://weareudream-code.github.io/udream-desk/
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: BASE_PATH=/udream-desk scripts/build-showcase.sh
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: showcase-site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

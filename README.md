@@ -2,6 +2,8 @@
 
 **An AI receptionist for local service businesses.** It answers web chat, text messages and phone calls in English, Spanish, Mandarin and Cantonese. It quotes from the shop's own price list, books into the shop's calendar, and hands anything risky to a person. Shop owners, or an agency running many shops, see every conversation and every action the AI took in one console.
 
+**Live demo:** [weareudream-code.github.io/udream-desk](https://weareudream-code.github.io/udream-desk/), a scripted walkthrough of five sample conversations (booking, Spanish, a safety hand-off, a jailbreak attempt, Cantonese) with every tool call shown. It runs offline: no live AI, no database.
+
 Built by **Yi Xuan (Dovi) Mok** · [udreament.com](https://udreament.com) · dovimok020703@gmail.com
 
 ![Console](docs/console.png)
